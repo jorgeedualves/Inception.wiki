@@ -1,5 +1,3 @@
-# CONTAINER
-
 Um container é uma tecnologia de virtualização leve e portátil que permite empacotar um aplicativo, suas dependências e configurações em um ambiente isolado chamado de contêiner. Os contêineres são uma solução para o problema de garantir que um aplicativo funcione de maneira consistente em diferentes ambientes, como desenvolvimento, teste e produção.
 
 Aqui estão algumas características-chave dos contêineres:
