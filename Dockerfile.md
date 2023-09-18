@@ -6,6 +6,33 @@ A criação de um Dockerfile permite automatizar o processo de construção de i
 
 Em resumo, um Dockerfile é um arquivo de configuração que descreve como construir uma imagem Docker personalizada, o que simplifica o processo de criação, distribuição e execução de aplicativos em contêineres.
 
+***
+
+
+## Um Dockerfile contém uma série de instruções que são executadas sequencialmente para construir a imagem:
+
+**FROM:** Especifica a imagem base a partir da qual a sua imagem será construída. Por exemplo, você pode começar com uma imagem oficial do Ubuntu, Alpine Linux, CentOS, ou outra imagem base.
+
+**RUN:** Executa comandos dentro da imagem durante o processo de construção. Isso pode ser usado para instalar pacotes, configurar o ambiente e realizar outras tarefas de construção.
+
+**COPY e ADD:** Copia arquivos e diretórios do sistema de arquivos local para a imagem. O COPY é usado principalmente para copiar arquivos, enquanto o ADD pode ser usado para copiar arquivos e também para descompactar arquivos tar.
+
+**WORKDIR:** Define o diretório de trabalho atual dentro da imagem, onde os comandos subsequentes serão executados.
+
+**EXPOSE:** Informa quais portas da imagem estarão disponíveis para conexões externas quando a imagem for executada.
+
+**CMD e ENTRYPOINT:** Define o comando padrão a ser executado quando um contêiner for iniciado. O CMD normalmente fornece argumentos que podem ser substituídos na linha de comando quando o contêiner é iniciado, enquanto o ENTRYPOINT fornece o comando principal do contêiner, que pode ser complementado com argumentos.
+
+**ENV:** Define variáveis de ambiente dentro da imagem, que podem ser usadas por processos em execução no contêiner.
+
+**LABEL:** Adiciona metadados à imagem, como descrições, informações de versão e identificação do mantenedor.
+
+**USER:** Define o usuário que será usado quando o contêiner for executado.
+
+**VOLUME:** Especifica diretórios que serão montados como volumes, permitindo o armazenamento de dados fora do sistema de arquivos do contêiner
+
+***
+
 ## Docker Build
 
 O comando "docker build" é uma instrução do Docker, uma plataforma de contêinerização, usada para construir uma imagem Docker personalizada a partir de um Dockerfile. Uma imagem Docker é um pacote autônomo que contém um aplicativo e todas as suas dependências, pronto para ser executado em um contêiner.
